@@ -1,0 +1,5 @@
+torch>=2.4
+ultralytics>=8.4
+opencv-python
+numpy
+pycocotools
